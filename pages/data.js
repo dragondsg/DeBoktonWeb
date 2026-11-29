@@ -21,7 +21,7 @@ const series = [
 		preview: "ch1pfp.pdf"
 	},
 	{	id: "faeborn", seriesName: "FaeBorn", author: "Renee Greene", illustrator: "",
-		books: ["faeborn1", "faeborn2", "faeborn3"], genres: ["Fantasy", "Dystopia", "BattleMage"], category: ["novel", "audio"],
+		books: ["faeborn1", "faeborn2", "faeborn3", "faebornp"], genres: ["Fantasy", "Dystopia", "BattleMage"], category: ["novel", "audio"],
 		images: {series: "ntrfaeborn.jpg", square: "featurefaeborn.png"}, featured: true,
 		preview: "ch1faeborn.pdf"
 	},
@@ -436,6 +436,13 @@ const books = [
 	
 										/*Novels: Trilogies and Quartets*/
 /*Faeborn*/	
+	{	id: "faebornp", name: "The Power Duo", pageNum: 243, wordCount: "50,000", price: 13.99,
+		images: {cover: "novfaebornp.jpg", audio: ""},
+		description: "The prequel to the Faeborn Trilogy",
+		links: {paperback: "",
+			kindle: "",
+			audiobook: ""},
+	},
 	{	id: "faeborn1", name: "War Mages", pageNum: 323, wordCount: "75,000", price: 14.99,
 		images: {cover: "novfaeborn1.jpg", audio: "audiofaeborn1.jpg"},
 		description: "War is death. Thus, the arena was created to civilize war. All battles must be fought in the arena by war mages who have gone into the Fae forest on soul quests and gained enhanced abilities and magical weapons.</p><p>Niam has trained his entire life to be a war mage, but when he finally becomes one, he learns the brutality of the system. If he can’t change the corrupted system, people he loves will die.",
@@ -1392,7 +1399,7 @@ const books = [
 	},
 	{	id: "derekdragon1", name: "Derek the dragon rider", pageNum: 35, wordCount: 0, price: 11.99,
 		images: {cover: "pbderekdragonsm.jpg", audio: ""},
-		description: "",
+		description: "Derek loves dragons and hopes to one day go to the Dragon Academy and learn to be a dragon rider like his father, but he's too young. When the dragon riders need to save a dragon egg trapped by an avalanche in a cave, they can't fit. Derek can. He saves the dragon egg and becomes the youngest dragon rider ever.",
 		links: {paperback: "https://www.amazon.com/dp/B0HT6FZVPF/ref=sr_1_5?dib=eyJ2IjoiMSJ9.W1pRbfZsjnlirj1hlv4BuZxvCbYtoTIHJ-zlg5VsrV7GjHj071QN20LucGBJIEps.ZRh1TpNKT33MoNrT-B3dyKogHD_DEvXduHUsoMwbd4Q&dib_tag=se&qid=1795869611&refinements=p_27%3AJudieth+Roy&s=books&sr=1-5&text=Judieth+Roy",
 			kindle: "",
 			audiobook: ""},
